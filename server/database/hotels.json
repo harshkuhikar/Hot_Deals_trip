@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "name": "Fabexpress Premium Room I",
+    "description": "Attractively located in the South Delhi district of New Delhi, FabExpress Premium Room I is situated 3.2 km from Qutub Minar, 4.1 km from Garden of Five Senses and 6.8 km from Red Fort.",
+    "location": "H No. 31 32 Begampur Park, New Delhi",
+    "address": "H No. 31 32 Begampur Park, New Delhi, Delhi 110016",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "country": "India",
+    "zipCode": "110016",
+    "rating": 4.2,
+    "reviewCount": 156,
+    "price": 1324,
+    "originalPrice": 2000,
+    "images": [
+      "https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/237272/pexels-photo-237272.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "amenities": ["Breakfast available (surcharge)", "WiFi", "AC", "TV"],
+    "facilities": ["Free WiFi", "Air Conditioning", "24-hour front desk", "Room service"],
+    "roomTypes": [
+      {
+        "id": 1,
+        "name": "Premium Room",
+        "description": "Spacious premium room with modern amenities and city view.",
+        "price": 1324,
+        "originalPrice": 2000,
+        "images": [
+          "https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800",
+          "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=800"
+        ],
+        "amenities": ["King Bed", "AC", "WiFi", "TV", "Mini Fridge"],
+        "maxGuests": 2,
+        "bedType": "King Bed",
+        "size": "25 sqm"
+      },
+      {
+        "id": 2,
+        "name": "Deluxe Room",
+        "description": "Luxurious deluxe room with balcony and premium amenities.",
+        "price": 1800,
+        "originalPrice": 2500,
+        "images": [
+          "https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=800",
+          "https://images.pexels.com/photos/237272/pexels-photo-237272.jpeg?auto=compress&cs=tinysrgb&w=800"
+        ],
+        "amenities": ["Queen Bed", "AC", "WiFi", "TV", "Mini Fridge", "Balcony"],
+        "maxGuests": 3,
+        "bedType": "Queen Bed",
+        "size": "30 sqm"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Hotel Kishore Da Inn",
+    "description": "Located in New Delhi (Mahipalpur), Airport T Palace is within a 15-minute drive of DLF Cyber City and Ambience Mall.",
+    "location": "A 28/1, A Block Street 1, Road No. 1 Mahipalpur, New Delhi",
+    "address": "A 28/1, A Block Street 1, Road No. 1 Mahipalpur, New Delhi 110037",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "country": "India",
+    "zipCode": "110037",
+    "rating": 3.8,
+    "reviewCount": 89,
+    "price": 1321,
+    "originalPrice": 1800,
+    "images": [
+      "https://images.pexels.com/photos/237272/pexels-photo-237272.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "amenities": ["Free self parking", "Breakfast available (surcharge)", "Free WiFi"],
+    "facilities": ["Free parking", "Free WiFi", "24-hour reception", "Airport shuttle"],
+    "roomTypes": [
+      {
+        "id": 3,
+        "name": "Standard Room",
+        "description": "Comfortable standard room with essential amenities.",
+        "price": 1321,
+        "originalPrice": 1800,
+        "images": [
+          "https://images.pexels.com/photos/237272/pexels-photo-237272.jpeg?auto=compress&cs=tinysrgb&w=800",
+          "https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=800"
+        ],
+        "amenities": ["Double Bed", "AC", "WiFi", "TV"],
+        "maxGuests": 2,
+        "bedType": "Double Bed",
+        "size": "20 sqm"
+      },
+      {
+        "id": 4,
+        "name": "Executive Room",
+        "description": "Executive room with business amenities and city view.",
+        "price": 1800,
+        "originalPrice": 2200,
+        "images": [
+          "https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg?auto=compress&cs=tinysrgb&w=800",
+          "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=800"
+        ],
+        "amenities": ["King Bed", "AC", "WiFi", "TV", "Work Desk", "Mini Bar"],
+        "maxGuests": 2,
+        "bedType": "King Bed",
+        "size": "28 sqm"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Taj Palace Mumbai",
+    "description": "Luxury heritage hotel overlooking the Arabian Sea with world-class amenities and service.",
+    "location": "Apollo Bunder, Mumbai, Maharashtra",
+    "address": "Apollo Bunder, Mumbai, Maharashtra 400001",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "zipCode": "400001",
+    "rating": 4.8,
+    "reviewCount": 324,
+    "price": 8999,
+    "originalPrice": 12999,
+    "images": [
+      "https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/237272/pexels-photo-237272.jpeg?auto=compress&cs=tinysrgb&w=800"
+    ],
+    "amenities": ["Pool", "Spa", "Restaurant", "Gym", "WiFi"],
+    "facilities": ["Swimming Pool", "Spa & Wellness", "Multiple Restaurants", "Fitness Center", "Business Center"],
+    "roomTypes": [
+      {
+        "id": 5,
+        "name": "Sea View Room",
+        "description": "Elegant room with stunning Arabian Sea views and luxury amenities.",
+        "price": 8999,
+        "originalPrice": 12999,
+        "images": [
+          "https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800",
+          "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=800"
+        ],
+        "amenities": ["King Bed", "Sea View", "AC", "WiFi", "Mini Bar", "Balcony"],
+        "maxGuests": 2,
+        "bedType": "King Bed",
+        "size": "40 sqm"
+      },
+      {
+        "id": 6,
+        "name": "Presidential Suite",
+        "description": "Luxurious presidential suite with panoramic sea views and premium services.",
+        "price": 25000,
+        "originalPrice": 35000,
+        "images": [
+          "https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=800",
+          "https://images.pexels.com/photos/237272/pexels-photo-237272.jpeg?auto=compress&cs=tinysrgb&w=800"
+        ],
+        "amenities": ["King Bed", "Living Room", "Sea View", "Butler Service", "Private Terrace"],
+        "maxGuests": 4,
+        "bedType": "King Bed + Sofa Bed",
+        "size": "120 sqm"
+      }
+    ],
+    "featured": true
+  }
+]

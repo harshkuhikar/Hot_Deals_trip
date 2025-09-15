@@ -1,0 +1,227 @@
+[
+  {
+    "id": "AI101",
+    "airline": "Air India",
+    "flightNumber": "AI 101",
+    "aircraft": "Boeing 737",
+    "departure": {
+      "airport": "BOM",
+      "city": "Mumbai",
+      "country": "India",
+      "time": "06:00",
+      "date": "2025-01-20T06:00:00Z"
+    },
+    "arrival": {
+      "airport": "DEL",
+      "city": "Delhi",
+      "country": "India",
+      "time": "08:15",
+      "date": "2025-01-20T08:15:00Z"
+    },
+    "duration": "2h 15m",
+    "stops": 0,
+    "price": 4999,
+    "originalPrice": 7999,
+    "class": "Economy"
+  },
+  {
+    "id": "SG301",
+    "airline": "SpiceJet",
+    "flightNumber": "SG 301",
+    "aircraft": "Boeing 737",
+    "departure": {
+      "airport": "STV",
+      "city": "Surat",
+      "country": "India",
+      "time": "07:30",
+      "date": "2025-01-20T07:30:00Z"
+    },
+    "arrival": {
+      "airport": "GOI",
+      "city": "Goa",
+      "country": "India",
+      "time": "09:15",
+      "date": "2025-01-20T09:15:00Z"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "price": 4999,
+    "originalPrice": 7999,
+    "class": "Economy"
+  },
+  {
+    "id": "EK502",
+    "airline": "Emirates",
+    "flightNumber": "EK 502",
+    "aircraft": "Boeing 777",
+    "departure": {
+      "airport": "BOM",
+      "city": "Mumbai",
+      "country": "India",
+      "time": "03:45",
+      "date": "2025-01-20T03:45:00Z"
+    },
+    "arrival": {
+      "airport": "DXB",
+      "city": "Dubai",
+      "country": "UAE",
+      "time": "06:15",
+      "date": "2025-01-20T06:15:00Z"
+    },
+    "duration": "3h 30m",
+    "stops": 0,
+    "price": 14999,
+    "originalPrice": 22999,
+    "class": "Economy"
+  },
+  {
+    "id": "AI132",
+    "airline": "Air India",
+    "flightNumber": "AI 132",
+    "aircraft": "Boeing 787",
+    "departure": {
+      "airport": "DEL",
+      "city": "Delhi",
+      "country": "India",
+      "time": "02:30",
+      "date": "2025-01-20T02:30:00Z"
+    },
+    "arrival": {
+      "airport": "DXB",
+      "city": "Dubai",
+      "country": "UAE",
+      "time": "05:00",
+      "date": "2025-01-20T05:00:00Z"
+    },
+    "duration": "3h 30m",
+    "stops": 0,
+    "price": 12999,
+    "originalPrice": 19999,
+    "class": "Economy"
+  },
+  {
+    "id": "EK503",
+    "airline": "Emirates",
+    "flightNumber": "EK 503",
+    "aircraft": "Airbus A380",
+    "departure": {
+      "airport": "AUH",
+      "city": "Abu Dhabi",
+      "country": "UAE",
+      "time": "08:00",
+      "date": "2025-01-20T08:00:00Z"
+    },
+    "arrival": {
+      "airport": "BOM",
+      "city": "Mumbai",
+      "country": "India",
+      "time": "13:30",
+      "date": "2025-01-20T13:30:00Z"
+    },
+    "duration": "3h 30m",
+    "stops": 0,
+    "price": 13999,
+    "originalPrice": 20999,
+    "class": "Economy"
+  },
+  {
+    "id": "SG201",
+    "airline": "SpiceJet",
+    "flightNumber": "SG 201",
+    "aircraft": "Boeing 737 MAX",
+    "departure": {
+      "airport": "BOM",
+      "city": "Mumbai",
+      "country": "India",
+      "time": "14:30",
+      "date": "2025-01-20T14:30:00Z"
+    },
+    "arrival": {
+      "airport": "DEL",
+      "city": "Delhi",
+      "country": "India",
+      "time": "16:45",
+      "date": "2025-01-20T16:45:00Z"
+    },
+    "duration": "2h 15m",
+    "stops": 0,
+    "price": 5499,
+    "originalPrice": 8499,
+    "class": "Economy"
+  },
+  {
+    "id": "UK955",
+    "airline": "Vistara",
+    "flightNumber": "UK 955",
+    "aircraft": "Airbus A320",
+    "departure": {
+      "airport": "BOM",
+      "city": "Mumbai",
+      "country": "India",
+      "time": "20:15",
+      "date": "2025-01-20T20:15:00Z"
+    },
+    "arrival": {
+      "airport": "DEL",
+      "city": "Delhi",
+      "country": "India",
+      "time": "22:30",
+      "date": "2025-01-20T22:30:00Z"
+    },
+    "duration": "2h 15m",
+    "stops": 0,
+    "price": 6999,
+    "originalPrice": 9999,
+    "class": "Premium Economy"
+  },
+  {
+    "id": "AI201",
+    "airline": "Air India",
+    "flightNumber": "AI 201",
+    "aircraft": "Boeing 737",
+    "departure": {
+      "airport": "IDR",
+      "city": "Indore",
+      "country": "India",
+      "time": "09:00",
+      "date": "2025-01-20T09:00:00Z"
+    },
+    "arrival": {
+      "airport": "TNE",
+      "city": "Thane",
+      "country": "India",
+      "time": "11:30",
+      "date": "2025-01-20T11:30:00Z"
+    },
+    "duration": "2h 30m",
+    "stops": 0,
+    "price": 5999,
+    "originalPrice": 8999,
+    "class": "Economy"
+  },
+  {
+    "id": "SG401",
+    "airline": "SpiceJet",
+    "flightNumber": "SG 401",
+    "aircraft": "Boeing 737",
+    "departure": {
+      "airport": "TNE",
+      "city": "Thane",
+      "country": "India",
+      "time": "15:00",
+      "date": "2025-01-20T15:00:00Z"
+    },
+    "arrival": {
+      "airport": "VTZ",
+      "city": "Visakhapatnam",
+      "country": "India",
+      "time": "17:45",
+      "date": "2025-01-20T17:45:00Z"
+    },
+    "duration": "2h 45m",
+    "stops": 0,
+    "price": 6499,
+    "originalPrice": 9499,
+    "class": "Economy"
+  }
+]
